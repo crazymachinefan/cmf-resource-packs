@@ -2,7 +2,7 @@
 name: Visual problem
 about: Z-fighting and broken models
 title: "[ISSUE] "
-labels: ''
+labels: 'issue'
 assignees: ''
 
 ---
