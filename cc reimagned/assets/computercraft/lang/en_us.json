@@ -1,0 +1,7 @@
+{
+	"block.computercraft.disk_drive": "Card Reader",
+	"gui.computercraft.config.floppy_space_limit": "Memory Card space limit (bytes)",
+	"gui.computercraft.config.floppy_space_limit.tooltip": "The disk space limit for memory cards, in bytes.",
+	"item.computercraft.disk": "Memory Card",
+	"item.computercraft.treasure_disk": "Peculiar Memory Card"
+}

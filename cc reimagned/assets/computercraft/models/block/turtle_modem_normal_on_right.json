@@ -1,0 +1,4 @@
+{
+  "parent": "computercraft:block/turtle_modem_on_right",
+  "textures": {"texture": "computercraft:block/wireless_modem_normal_face_on"}
+}

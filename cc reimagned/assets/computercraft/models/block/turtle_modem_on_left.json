@@ -1,0 +1,46 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"render_type": "cutout",
+	"textures": {
+		"1": "computercraft:block/wireless_modem_lights",
+		"particle": "#texture"
+	},
+	"elements": [
+		{
+			"from": [0.5, 4, 4],
+			"to": [2, 12, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -0.5, 0.5]},
+			"faces": {
+				"north": {"uv": [0, 2, 2, 14], "texture": "#texture"},
+				"south": {"uv": [14, 2, 16, 14], "texture": "#texture"},
+				"west": {"uv": [2, 2, 14, 14], "texture": "#texture"},
+				"up": {"uv": [2, 0, 14, 2], "rotation": 90, "texture": "#texture"},
+				"down": {"uv": [2, 14, 14, 16], "rotation": 270, "texture": "#texture"}
+			}
+		},
+		{
+			"from": [2, 8, 8],
+			"to": [3, 12, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 10, 10]},
+			"faces": {
+				"south": {"uv": [0, 0, 1, 4], "texture": "#1"},
+				"up": {"uv": [0, 0, 1, 4], "texture": "#1"}
+			}
+		},
+		{
+			"from": [0.5, 4, 4],
+			"to": [2, 12, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -0.5, 0.5]},
+			"faces": {
+				"north": {"uv": [0, 2, 2, 14], "texture": "#1"},
+				"south": {"uv": [14, 2, 16, 14], "texture": "#1"},
+				"west": {"uv": [2, 2, 14, 14], "texture": "#1"},
+				"up": {"uv": [2, 0, 14, 2], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [2, 14, 14, 16], "rotation": 270, "texture": "#1"}
+			}
+		}
+	],
+	"computercraft:emissive_texture": "1"
+}

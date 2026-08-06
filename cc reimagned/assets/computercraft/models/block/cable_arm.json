@@ -1,0 +1,35 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"render_type": "cutout",
+	"textures": {
+		"2": "computercraft:block/cable_side_lights",
+		"side": "computercraft:block/cable_side",
+		"particle": "computercraft:block/cable_core"
+	},
+	"elements": [
+		{
+			"from": [6, 6, 10],
+			"to": [10, 10, 16],
+			"faces": {
+				"east": {"uv": [10, 6, 16, 10], "texture": "#side"},
+				"west": {"uv": [0, 6, 6, 10], "texture": "#side"},
+				"up": {"uv": [6, 10, 10, 16], "texture": "#side"},
+				"down": {"uv": [6, 0, 10, 6], "texture": "#side"}
+			}
+		},
+		{
+			"from": [5.99, 5.99, 9.99],
+			"to": [10.01, 10.01, 16.01],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6, 6, 14]},
+			"faces": {
+				"east": {"uv": [0, 6, 6, 10], "texture": "#2", "neoforge_data": {"block_light": 15, "sky_light": 15}},
+				"west": {"uv": [10, 6, 16, 10], "texture": "#2", "neoforge_data": {"block_light": 15, "sky_light": 15}},
+				"up": {"uv": [6, 10, 10, 16], "texture": "#2", "neoforge_data": {"block_light": 15, "sky_light": 15}},
+				"down": {"uv": [6, 0, 10, 6], "texture": "#2", "neoforge_data": {"block_light": 15, "sky_light": 15}}
+			}
+		}
+	],
+	"computercraft:emissive_texture": "2"
+}

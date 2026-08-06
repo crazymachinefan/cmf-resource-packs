@@ -1,0 +1,79 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"render_type": "cutout",
+	"textures": {
+		"0": "computercraft:block/computer_advanced_back_cutout",
+		"1": "computercraft:block/computer_advanced_bottom",
+		"2": "computercraft:block/computer_advanced_front_cutout",
+		"3": "computercraft:block/computer_advanced_side_cutout",
+		"4": "computercraft:block/computer_advanced_top",
+		"5": "computercraft:block/computer_blink",
+		"6": "computercraft:block/rgb",
+		"particle": "computercraft:block/computer_advanced_side_cutout"
+	},
+	"elements": [
+		{
+			"name": "rgb",
+			"from": [0.0005, 0.0005, 0.0005],
+			"to": [15.9995, 15.9995, 15.9995],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 1], "texture": "#6", "cullface": "north", "neoforge_data": {"block_light": 15, "sky_light": 15}},
+				"east": {"uv": [0, 0, 16, 1], "texture": "#6", "cullface": "east", "neoforge_data": {"block_light": 15, "sky_light": 15}},
+				"south": {"uv": [0, 0, 16, 1], "texture": "#6", "cullface": "south", "neoforge_data": {"block_light": 15, "sky_light": 15}},
+				"west": {"uv": [0, 0, 16, 1], "texture": "#6", "cullface": "west", "neoforge_data": {"block_light": 15, "sky_light": 15}}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#2", "cullface": "north"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#3", "cullface": "east"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#0", "cullface": "south"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#3", "cullface": "west"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#4", "cullface": "up"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#1", "cullface": "down"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#5", "cullface": "north", "neoforge_data": {"block_light": 15, "sky_light": 15}}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 45, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -135, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"scale": [0.625, 0.625, 0.625]
+		},
+		"fixed": {
+			"scale": [0.5, 0.5, 0.5]
+		}
+	},
+	"computercraft:emissive_texture": "5, 6"
+}
