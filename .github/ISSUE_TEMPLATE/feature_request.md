@@ -2,7 +2,7 @@
 name: Feature request
 about: Suggest a change. Mostly to judge popularity, no guarantees
 title: "[Request]"
-labels: ''
+labels: 'issue'
 assignees: ''
 
 ---
